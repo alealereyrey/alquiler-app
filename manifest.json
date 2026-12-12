@@ -1,0 +1,17 @@
+{
+  "background_color": "#0d47a1",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "name": "Departamentos",
+  "scope": ".",
+  "short_name": "Departamentos",
+  "start_url": ".",
+  "theme_color": "#0d47a1"
+}

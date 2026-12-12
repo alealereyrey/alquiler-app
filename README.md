@@ -1,4 +1,4 @@
-# Departamentos — cáscara PWA
+# Servicios CdLP — cáscara PWA
 
 Esta carpeta es una página instalable (PWA) con icono completo que abre tu web app de Google Apps Script.
 
